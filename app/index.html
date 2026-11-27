@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — real deals, checked 27 Nov 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="kicker">Black Friday &middot; Friday 27 November 2026</p>
+    <h1>Black Friday Deal Finder</h1>
+    <p class="tagline">Real deals, found and price-checked by hand — each one with
+      its store, its usual price, and an honest verdict on whether the discount is real.</p>
+    <p class="checked-note">All prices checked <strong>27 Nov 2026</strong> at the
+      store or in a named deals source. Prices move fast on Black Friday — the
+      store page is the final word.</p>
+  </div>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <div class="controls-inner">
+    <label class="control control-search">
+      <span>Search deals</span>
+      <input id="search" type="search" placeholder="Try &quot;headphones&quot; or &quot;SSD&quot;" autocomplete="off">
+    </label>
+    <label class="control">
+      <span>Category</span>
+      <select id="filter-category">
+        <option value="">All categories</option>
+      </select>
+    </label>
+    <label class="control">
+      <span>Store</span>
+      <select id="filter-store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label class="control">
+      <span>Minimum discount</span>
+      <select id="filter-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="control">
+      <span>Sort by</span>
+      <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="savings">Biggest saving ($)</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </label>
+  </div>
+  <p id="results-count" class="results-count" role="status"></p>
+  <p class="signal-legend">Signals:
+    <span class="signal-badge signal-new-low">New low</span> never cheaper &middot;
+    <span class="signal-badge signal-strong-price">Strong price</span> a real cut worth taking &middot;
+    <span class="signal-badge signal-routine-sale">Routine sale</span> the same price comes around often &middot;
+    <span class="signal-badge signal-inflated">Inflated</span> the headline discount overstates the saving.
+  </p>
+</section>
+
+<main>
+  <section id="deal-grid" class="deal-grid" aria-label="Deals"></section>
+  <p id="no-results" class="no-results" hidden>No deals match that search and
+    filter mix. <button id="clear-filters" type="button">Clear search and filters</button></p>
+
+  <section id="deal-detail" class="deal-detail" hidden aria-label="Deal detail"></section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>How these deals were checked:</strong> every price on this page was
+    read on 27 Nov 2026 at the store's own product page or in a deals source that
+    names the store, and each deal card names that source. The signal on each deal
+    — New low, Strong price, Routine sale or Inflated — is our honest read of the
+    price history behind the headline discount, with the evidence on the deal's
+    own page.</p>
+  <p>Black Friday Deal Finder — an original, hand-checked list. Store links open
+    the product at its store; we earn nothing from them.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
